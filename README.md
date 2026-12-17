@@ -13,9 +13,9 @@ BEN Solutions es un espacio dedicado al desarrollo de herramientas de software l
 - Auditoría técnica y transparencia de software.
 - Aplicaciones web, de escritorio y tecnologías geoespaciales.
 
-### DroidAudit · En desarrollo
+### [DroidAudit](https://github.com/bensolucions-create/DroidAudit) · Alfa experimental
 
-Herramienta experimental de auditoría local de aplicaciones Android mediante ADB. El prototipo inicial es de solo lectura, sin publicidad ni telemetría. Su publicación está pendiente de pruebas y revisión de seguridad.
+Herramienta de auditoría local de aplicaciones Android mediante ADB. El código fuente de la primera alfa está disponible bajo GPL-3.0-only. Es de solo lectura, sin publicidad ni telemetría. Las pruebas físicas y la revisión independiente siguen pendientes; no es una versión estable ni un desbloqueador.
 
 ## English
 
@@ -23,7 +23,7 @@ BEN Solutions is a space for open-source development, with a focus on privacy, s
 
 **Focus areas:** developer tools, automation, software transparency, web and desktop applications, and geospatial technologies.
 
-**In development — DroidAudit:** an experimental local, read-only Android package audit tool using ADB. Public release is pending testing and security review.
+**[DroidAudit](https://github.com/bensolucions-create/DroidAudit) — experimental alpha:** a local, read-only Android package audit tool using ADB. Source code is available under GPL-3.0-only; physical device testing and independent security review remain pending.
 
 ---
 
